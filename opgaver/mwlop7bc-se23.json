@@ -1,8 +1,8 @@
 {
  "text": "Fys betalingsgaranti",
  "who": "Alex",
- "done": false,
- "doneAt": null,
+ "done": true,
+ "doneAt": 1796720502950,
  "archived": false,
  "by": "Alex",
  "at": 1794979921224
