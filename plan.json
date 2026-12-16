@@ -920,6 +920,10 @@
   },
   "2026-12-18": {
    "Laura": {
+    "afternoon": [
+     "🫧 Tømme opper",
+     "🍱 Madkassen i opvaskemaskinen"
+    ],
     "morning": [
      "🥣 Spise",
      "👕 Tage tøj på",
@@ -929,6 +933,10 @@
     ]
    },
    "Max": {
+    "afternoon": [
+     "🍽️ Dække bord",
+     "🍱 Madkassen i opvaskemaskinen"
+    ],
     "morning": [
      "🥣 Spise",
      "👕 Tage tøj på",
@@ -937,6 +945,10 @@
     ]
    },
    "Stella": {
+    "afternoon": [
+     "🧽 Rydde op efter mad",
+     "🍱 Madkassen i opvaskemaskinen"
+    ],
     "morning": [
      "🥣 Spise",
      "👕 Tage tøj på",
@@ -946,23 +958,115 @@
     ]
    }
   },
+  "2026-12-19": {
+   "Laura": {
+    "afternoon": [
+     "🫧 Tømme opper"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "💇‍♀️ Hår/makeup",
+     "🪥 Børste tænder"
+    ]
+   },
+   "Max": {
+    "afternoon": [
+     "🍽️ Dække bord"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "🪥 Børste tænder"
+    ]
+   },
+   "Stella": {
+    "afternoon": [
+     "🧽 Rydde op efter mad"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "💇‍♀️ Hår/makeup",
+     "🪥 Børste tænder"
+    ]
+   }
+  },
+  "2026-12-20": {
+   "Laura": {
+    "afternoon": [
+     "🫧 Tømme opper",
+     "🧸 Rydde op på værelset",
+     "🧹 Gøre rent på værelset"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "💇‍♀️ Hår/makeup",
+     "🪥 Børste tænder"
+    ]
+   },
+   "Max": {
+    "afternoon": [
+     "🍽️ Dække bord"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "🪥 Børste tænder"
+    ]
+   },
+   "Stella": {
+    "afternoon": [
+     "🧽 Rydde op efter mad",
+     "🧸 Rydde op på værelset",
+     "🧹 Gøre rent på værelset"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "💇‍♀️ Hår/makeup",
+     "🪥 Børste tænder"
+    ]
+   }
+  },
   "2026-12-21": {
    "Laura": {
     "afternoon": [
      "🫧 Tømme opper",
      "🍱 Madkassen i opvaskemaskinen"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "💇‍♀️ Hår/makeup",
+     "🪥 Børste tænder",
+     "🎒 Pakke taske"
     ]
    },
    "Max": {
     "afternoon": [
      "🍽️ Dække bord",
      "🍱 Madkassen i opvaskemaskinen"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "🪥 Børste tænder",
+     "🎒 Pakke taske"
     ]
    },
    "Stella": {
     "afternoon": [
      "🧽 Rydde op efter mad",
      "🍱 Madkassen i opvaskemaskinen"
+    ],
+    "morning": [
+     "🥣 Spise",
+     "👕 Tage tøj på",
+     "💇‍♀️ Hår/makeup",
+     "🪥 Børste tænder",
+     "🎒 Pakke taske"
     ]
    }
   },
